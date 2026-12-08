@@ -25,11 +25,11 @@ export const siteConfig = {
       skills: ["Java", "Gradle", "Fabric API", "Minecraft API"],
     },
     {
-      name: "Adelaide University Space Society Website",
+      name: "Keo - Your All-in-One Coding Interview Preparation App",
       description:
-        "The official website for the Adelaide University Space Society, allowing people to sign up for a membership and view upcoming events. Implemented a content management system for easy updates.",
-      link: "https://auspacesociety.org/",
-      skills: ["React", "Node.js", "Stripe", "Vercel"],
+        "A comprehensive coding interview preparation app designed to help users ace their technical interviews with a wide range of practice problems and resources.",
+      link: "https://github.com/Zemphis/Keo",
+      skills: ["Vite", "Supabase", "TypeScript", "Tauri", "Google Auth", "Cloudflare Turnstile"],
     },
     {
       name: "This Website!",
